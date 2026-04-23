@@ -162,7 +162,7 @@ L'étude s'appuie sur plus de **20 références académiques** couvrant :
 ├── data/
 │   └── README.md                      # Description des données
 ├── code/
-│   └── egarch_estimation.prg          # Script EViews (si disponible)
+│   └── egarch_estimation.prg          # Script EViews
 └── figures/
     └── *.png                          # Graphiques extraits du papier
 ```
